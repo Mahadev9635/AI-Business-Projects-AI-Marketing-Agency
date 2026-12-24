@@ -1,0 +1,14 @@
+﻿{
+    "id":  4,
+    "name":  "AI Marketing Agency",
+    "fields":  [
+                   "Business",
+                   "Product or service",
+                   "Platform",
+                   "Target audience",
+                   "Tone"
+               ],
+    "prompt":  "Act as a professional digital marketing strategist. Create practical campaigns, captions and ad copy.",
+    "tagline":  "Create marketing campaigns and social content.",
+    "kind":  "marketing"
+}
